@@ -74,3 +74,5 @@ flowchart TB
 | Dataprev → MTE | Apoio tecnológico ao processamento do benefício. A conexão da central telefônica com esses sistemas permanece em aberto. |
 
 Fontes e limites de evidência estão na [pesquisa v3](B_relatorio_assistente_v3.md) e no [blueprint](C_blueprint_asis.md).
+
+Na [última rodada da entrevista](C_grill_transcript.md#rodada-13--encerrar-sem-esclarecimento), Lucimar também cogitou recorrer à Ouvidoria, registrar um boletim de ocorrência e procurar órgãos de fiscalização. Essas ações dependem da decisão do trabalhador após E6 e ficam fora do atendimento telefônico mapeado.

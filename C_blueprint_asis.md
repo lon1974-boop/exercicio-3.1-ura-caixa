@@ -40,6 +40,8 @@ O processamento financeiro segue um calendário próprio. O MTE envia lotes à C
 | 6 | Os canais posteriores partem da decisão do trabalhador. Entre MTE e Caixa, o diagrama representa o envio de lotes e o retorno dos registros. |
 | 7–10 | A tela e o extrato ajudam a identificar a dúvida em E1, o site oficial orienta a busca do contato em E2 e o trabalhador pode relatar a divergência na consulta em E4. A causa da divergência continua a confirmar. |
 | 11 · análise do Codex | Em E5, uma resposta pode ser útil se esclarecer se houve crédito ou apenas liberação da parcela. A disponibilidade desse detalhe no 0800 continua a confirmar. |
+| 12 | Para Lucimar, a resposta em E5 precisa confirmar a atualização do sistema e o crédito efetivo, pois a dúvida é sobre o que chegou à conta. |
+| 13 | Se a ligação terminar em E6 com a divergência em aberto, Lucimar considera levar o caso à Ouvidoria e depois recorrer a boletim de ocorrência e órgãos de fiscalização. São iniciativas posteriores cogitadas na entrevista. |
 
 ## Evidência dos contatos e da retaguarda
 

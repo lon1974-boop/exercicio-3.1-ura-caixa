@@ -161,3 +161,27 @@ Uma resposta útil diria, se a central tiver acesso à informação, qual parcel
 ### Encerramento da tentativa · Análise do Codex
 
 Em E6, o trabalhador encerra com esclarecimento quando o retorno resolve a dúvida que motivou a chamada. Se a resposta disser apenas que a parcela foi liberada e o crédito seguir sem explicação, o desfecho é sem esclarecimento. Depois de desligar, ele pode consultar os aplicativos oficiais ou iniciar um novo contato pelo 158 para buscar informações sobre o benefício. Um débito bancário separado teria de ser esclarecido pelo canal da instituição responsável pela conta, fora da jornada telefônica mapeada.
+
+### Rodada 12 · Confirmar o crédito na conta
+
+**Codex**
+
+Que informação você precisaria ouvir do Caixa Cidadão para distinguir uma parcela liberada de um pagamento que realmente caiu na conta?
+
+**Lucimar**
+
+que houve a atualização do sistema e que a parcela liberada caiu na conta
+
+**Decisão:** em E5, para Lucimar, a resposta precisa confirmar a atualização do sistema e o crédito efetivo da parcela liberada. A entrevista estabelece o que o trabalhador procura confirmar. A capacidade do 0800 de fornecer essa informação permanece a verificar.
+
+### Rodada 13 · Encerrar sem esclarecimento
+
+**Codex**
+
+Se o Caixa Cidadão confirmasse a liberação, mas o crédito ainda não aparecesse no extrato, o que você faria depois de desligar?
+
+**Lucimar**
+
+registrar na ouvidoria e depois uma denúncia por meio de um boletim de ocorrência, além dos órgãos de fiscalização.
+
+**Decisão:** em E6, a confirmação de liberação com a divergência ainda em aberto é um encerramento sem esclarecimento. Lucimar considera registrar o caso na Ouvidoria e depois recorrer a boletim de ocorrência e a órgãos de fiscalização. Essas iniciativas são escolhas cogitadas para depois da ligação. A entrevista não estabelece a causa da divergência nem os requisitos para esses registros.
