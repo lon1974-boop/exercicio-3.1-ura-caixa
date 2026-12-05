@@ -93,3 +93,71 @@ O trabalhador é o ator principal. O Caixa Cidadão é o contato visível da Cai
 As seis etapas aprovadas são: E1 perceber a dúvida, E2 encontrar o número, E3 discar, E4 tentar consultar a parcela, E5 avaliar a resposta e E6 encerrar a tentativa.
 
 [Blueprint AS-IS](C_blueprint_asis.md) · [Diagrama AS-IS](D_diagrama_asis.md)
+
+## Complemento à entrevista após a prévia do autograde
+
+### Rodada 7 · O que motiva a ligação
+
+**Codex**
+
+O que o trabalhador vê na tela do benefício e no extrato que o leva a ligar para a Caixa?
+
+**Lucimar**
+
+Na tela do benefício, o trabalhador vê o valor aprovado e liberado para pagamento, mas, ao conferir o extrato bancário, encontra um saldo divergente, menor ou sem o lançamento do crédito esperado. Essa inconsistência entre o que consta no sistema e o que de fato caiu na conta gera insegurança e o leva a ligar para a Caixa para esclarecer o motivo do bloqueio ou da falta do depósito.
+
+**Decisão:** em E1, a comparação entre a tela do benefício e o extrato é uma situação que pode motivar a consulta. O trabalhador procura esclarecer a causa da diferença. A possibilidade de bloqueio é uma hipótese do trabalhador.
+
+### Rodada 8 · Encontrar o número
+
+**Codex**
+
+Onde o trabalhador buscaria o telefone da Caixa e como confirmaria que aquele é o canal certo para consultar a parcela do Seguro-Desemprego?
+
+**Lucimar**
+
+no site oficial
+
+**Decisão:** em E2, o trabalhador procura o número no site oficial da Caixa.
+
+### Rodada 9 · Identificar o canal certo
+
+**Codex**
+
+O que o trabalhador procuraria na página oficial da Caixa para confirmar que o telefone publicado atende consultas sobre parcelas do Seguro-Desemprego?
+
+**Lucimar**
+
+telefone e e-mail da áres responsável pelo seguro desemprego
+
+**Decisão:** em E2, o trabalhador procura contatos identificados como responsáveis pelo benefício. A FAQ da Caixa é a evidência de que o 0800 serve para consulta de parcelas. O e-mail aparece como contato que o trabalhador procuraria, com disponibilidade a confirmar.
+
+### Rodada 10 · Fazer a consulta
+
+**Codex**
+
+Se conseguir ser atendido pelo Caixa Cidadão, como o trabalhador explicaria a diferença entre o que aparece na tela do benefício e o que consta no extrato?
+
+**Lucimar**
+
+Explicaria que o valor que está aparecendo na tela contém um empréstimo (desconto) que ele não fez.
+
+**Decisão:** em E4, o trabalhador relata a diferença no valor e o desconto que atribui a um empréstimo que diz não ter contratado. A relação entre o desconto e a parcela é uma dúvida do trabalhador a esclarecer.
+
+### Rodada 11 · Avaliar a resposta
+
+**Codex**
+
+Que informação o Caixa Cidadão precisaria dar para o trabalhador saber se a diferença veio do pagamento da parcela ou de um desconto na conta?
+
+**Lucimar**
+
+quero que você mesmo dê as respostas. Faça
+
+**Análise do Codex, a pedido de Lucimar**
+
+Uma resposta útil diria, se a central tiver acesso à informação, qual parcela está sendo consultada, se ela foi apenas liberada ou se há confirmação de pagamento, e qual valor e data constam no registro. O trabalhador poderia comparar esses dados com o lançamento de crédito e com eventuais débitos no extrato. Se o valor integral entrou e aparece um débito separado, o débito é o que precisa ser esclarecido. Se o crédito esperado não aparece ou veio com outro valor, a divergência do pagamento continua em aberto. As fontes não mostram quais desses dados o 0800 efetivamente informa.
+
+### Encerramento da tentativa · Análise do Codex
+
+Em E6, o trabalhador encerra com esclarecimento quando o retorno resolve a dúvida que motivou a chamada. Se a resposta disser apenas que a parcela foi liberada e o crédito seguir sem explicação, o desfecho é sem esclarecimento. Depois de desligar, ele pode consultar os aplicativos oficiais ou iniciar um novo contato pelo 158 para buscar informações sobre o benefício. Um débito bancário separado teria de ser esclarecido pelo canal da instituição responsável pela conta, fora da jornada telefônica mapeada.

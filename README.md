@@ -14,6 +14,6 @@
 | [B_relatorio_assistente_v2.md](B_relatorio_assistente_v2.md) | Revisão que responde à primeira auditoria |
 | [B_relatorio_auditoria_v2.md](B_relatorio_auditoria_v2.md) | Segunda auditoria no Gemini |
 | [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md) | Versão final da pesquisa após a segunda auditoria |
-| [C_grill_transcript.md](C_grill_transcript.md) | Seis rodadas concluídas no Codex |
+| [C_grill_transcript.md](C_grill_transcript.md) | Entrevista no Codex com respostas de Lucimar e análise complementar identificada |
 | [C_blueprint_asis.md](C_blueprint_asis.md) | Blueprint da consulta telefônica com cinco camadas e seis etapas |
 | [D_diagrama_asis.md](D_diagrama_asis.md) | Diagrama da jornada, dos canais posteriores e da retaguarda |
